@@ -5,11 +5,13 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
     int num, n, remainder, reversed;
 
+    pj_header(7);
     printf("Enter a number: ");
     scanf("%d", &num);
 

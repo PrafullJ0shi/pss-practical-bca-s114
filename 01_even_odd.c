@@ -5,19 +5,20 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
-    int customer_id;
+    int id;
 
+    pj_header(1);
     printf("Enter customer ID: ");
-    scanf("%d", &customer_id);
+    scanf("%d", &id);
 
-    if (customer_id % 2 == 0) {
-        printf("Customer ID %d is even.\n", customer_id);
-    } else {
-        printf("Customer ID %d is odd.\n", customer_id);
-    }
+    if (id % 2 == 0)
+        printf("Customer ID %d is even.\n", id);
+    else
+        printf("Customer ID %d is odd.\n", id);
 
     return 0;
 }

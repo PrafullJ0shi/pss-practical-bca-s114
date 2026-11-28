@@ -5,12 +5,14 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
     int marks[100];
     int n, i, largest;
 
+    pj_header(9);
     printf("Enter the number of students: ");
     scanf("%d", &n);
 

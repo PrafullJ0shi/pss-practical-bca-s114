@@ -6,11 +6,13 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
     int code, n, digit, sum;
 
+    pj_header(4);
     printf("Enter bank code: ");
     scanf("%d", &code);
 

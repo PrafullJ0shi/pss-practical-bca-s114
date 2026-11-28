@@ -5,23 +5,24 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
-    int score1, score2;
+    int a, b;
 
+    pj_header(2);
     printf("Enter score of student 1: ");
-    scanf("%d", &score1);
+    scanf("%d", &a);
     printf("Enter score of student 2: ");
-    scanf("%d", &score2);
+    scanf("%d", &b);
 
-    if (score1 > score2) {
-        printf("The higher score is %d.\n", score1);
-    } else if (score2 > score1) {
-        printf("The higher score is %d.\n", score2);
-    } else {
-        printf("Both students have the same score: %d.\n", score1);
-    }
+    if (a > b)
+        printf("The higher score is %d.\n", a);
+    else if (b > a)
+        printf("The higher score is %d.\n", b);
+    else
+        printf("Both students have the same score: %d.\n", a);
 
     return 0;
 }

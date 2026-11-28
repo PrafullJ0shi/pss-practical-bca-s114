@@ -5,12 +5,14 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
     int responses[100];
     int n, i, sum;
 
+    pj_header(10);
     printf("Enter the number of responses: ");
     scanf("%d", &n);
 

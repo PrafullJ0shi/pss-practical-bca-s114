@@ -5,21 +5,22 @@
  * Course: Problem Solving Skills - I (BCA-S114)
  */
 #include <stdio.h>
+#include "pj.h"
 
 int main(void)
 {
-    float temperature;
+    float t;
 
+    pj_header(3);
     printf("Enter temperature: ");
-    scanf("%f", &temperature);
+    scanf("%f", &t);
 
-    if (temperature > 0) {
-        printf("The temperature %.2f is positive.\n", temperature);
-    } else if (temperature < 0) {
-        printf("The temperature %.2f is negative.\n", temperature);
-    } else {
-        printf("The temperature %.2f is zero.\n", temperature);
-    }
+    if (t > 0)
+        printf("The temperature %.2f is positive.\n", t);
+    else if (t < 0)
+        printf("The temperature %.2f is negative.\n", t);
+    else
+        printf("The temperature is zero.\n");
 
     return 0;
 }
