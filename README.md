@@ -69,3 +69,11 @@ make clean
 
 The [screenshots](screenshots) folder has one terminal screenshot for each program,
 taken on my Linux machine while compiling and running it.
+
+## Output video
+
+A screen recording of the same session is on YouTube (2 min 45 s):
+
+https://youtu.be/SV4uP0U3h-o
+
+I compile and run all 10 programs on my Linux terminal. Each program prints my name, the course code and a build stamp.
