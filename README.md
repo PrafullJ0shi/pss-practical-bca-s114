@@ -20,15 +20,31 @@ All programs are written in C by me, Prafull Joshi, and tested on Linux with gcc
 
 Programs 1 to 4 are from Unit I. Programs 5 to 10 are from Unit II.
 
+`pj.h` is a small shared header. Every program calls `pj_header()` first, so the real output
+starts with my name, the course code, the program number and a build stamp:
+
+```
+== Prafull Joshi | BCA-S114 | P01 ==
+Build: 28-11-2026 15:20:00 IST commit 1a2b3c4
+```
+
+The build stamp (date, time and git commit) is passed by the Makefile with `-D`.
+
 ## How to run
 
 You need `gcc` (and `make` if you want to use the Makefile).
 
-Compile and run one program:
+Compile and run one program (with the build stamp):
 
 ```sh
-gcc -Wall -Wextra 01_even_odd.c -o even_odd
-./even_odd
+make 01_even_odd
+./01_even_odd
+```
+
+Plain gcc also works. The stamp then says "not set":
+
+```sh
+gcc -Wall -Wextra 01_even_odd.c -o 01_even_odd
 ```
 
 Build all programs:

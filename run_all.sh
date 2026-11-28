@@ -1,17 +1,15 @@
 #!/bin/sh
-# Compile and run every practical with sample input.
+# Build every practical with make, then run each one with sample input.
 # Usage: ./run_all.sh
 
 set -e
 cd "$(dirname "$0")"
+make --no-print-directory
 
 run() {
-    prog="$1"
-    input="$2"
-    echo "===== $prog ====="
-    gcc -Wall -Wextra "$prog.c" -o "$prog"
-    printf "%b" "$input" | "./$prog"
     echo
+    echo "===== $1 ====="
+    printf "%b" "$2" | "./$1"
 }
 
 run 01_even_odd "1042\n"
